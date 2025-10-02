@@ -4,6 +4,7 @@ import Layout from "../../components/Header/Header";
 import ProductDetails from "../../components/ProductDetails/ProductDetails";
 import { getProduct } from "../../utils/shopify";
 
+
 export default function Product({ product }) {
   return (
     <>
